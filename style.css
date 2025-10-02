@@ -13,6 +13,16 @@ body {
   font-family: sans-serif;
 }
 
+.svg-en {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.svg-en .svg {
+  transform: rotate(90deg);
+  width: 20px;
+}
+
 .sign {
   width: 100%;
   height: 100vh;
