@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "title": "Apple MacBook Pro 13",
+    "description": "13-inch, Apple M2 chip, 8GB RAM, 512GB SSD",
+    "price": 1599,
+    "old_price": 1699,
+    "rating": 5.0,
+    "sold": 72,
+    "category": "Laptop - MacBook Pro",
+    "image": "https://tse4.mm.bing.net/th/id/OIP.3n-YqDRM6mD-8TZntD54LQHaHa?pid=Api"
+  },
+  {
+    "id": 2,
+    "title": "Apple MacBook Pro 14",
+    "description": "14-inch, Apple M2 Pro chip, 16GB RAM, 1TB SSD",
+    "price": 2299,
+    "old_price": 2499,
+    "rating": 4.9,
+    "sold": 64,
+    "category": "Laptop - MacBook Air",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.C6_7Iv6Ento5iNepcxMgpAHaFj?pid=Api"
+  },
+  {
+    "id": 3,
+    "title": "Apple MacBook Pro 16",
+    "description": "16-inch, Apple M2 Max chip, 32GB RAM, 2TB SSD",
+    "price": 3499,
+    "old_price": 3799,
+    "rating": 5.0,
+    "sold": 35,
+    "category": "Ultrabook - Apple",
+    "image": "https://tse4.mm.bing.net/th/id/OIP.2ElKAilNAuKre_HoiU_VLgHaFj?pid=Api"
+  },
+  {
+    "id": 4,
+    "title": "Apple MacBook Pro 14 Space Gray",
+    "description": "14-inch Retina, Apple M3 chip, 16GB RAM, 512GB SSD",
+    "price": 1999,
+    "old_price": 2149,
+    "rating": 4.9,
+    "sold": 55,
+    "category": "Notebook - Apple",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.6pbbCNkIfwwX99p0Al5lIwHaFj?pid=Api"
+  },
+  {
+    "id": 5,
+    "title": "Apple MacBook Pro 16 Silver",
+    "description": "16-inch Retina, Apple M1 Max, 64GB RAM, 1TB SSD",
+    "price": 3299,
+    "old_price": 3499,
+    "rating": 5.0,
+    "sold": 41,
+    "category": "Premium Laptops",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.zarHFMhZNyJBtL6UeWPfVgHaFj?pid=Api"
+  },
+  {
+    "id": 6,
+    "title": "Apple MacBook Pro 13 M1",
+    "description": "13-inch, Apple M1 chip, 8GB RAM, 256GB SSD",
+    "price": 1299,
+    "old_price": 1399,
+    "rating": 4.8,
+    "sold": 98,
+    "category": "Apple Devices",
+    "image": "https://tse1.mm.bing.net/th/id/OIP.jn0px1vjzUpYIzkQEtOvdwHaHa?pid=Api"
+  },
+  {
+    "id": 7,
+    "title": "Apple MacBook Pro 14 M1 Pro",
+    "description": "14-inch, Apple M1 Pro chip, 16GB RAM, 512GB SSD",
+    "price": 1899,
+    "old_price": 1999,
+    "rating": 4.8,
+    "sold": 88,
+    "category": "Workstation Laptops",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.dlSkCUgkmayR6fz39LBEcwHaEK?pid=Api"
+  },
+  {
+    "id": 8,
+    "title": "Apple MacBook Pro 16 M2",
+    "description": "16-inch, Apple M2 Pro chip, 32GB RAM, 1TB SSD",
+    "price": 2899,
+    "old_price": 3099,
+    "rating": 4.9,
+    "sold": 77,
+    "category": "Portable Macs",
+    "image": "https://tse1.mm.bing.net/th/id/OIP.kHgJ_YPWQoP1dWWGx3yY4gHaEK?pid=Api"
+  },
+  {
+    "id": 9,
+    "title": "Apple MacBook Pro 15 Retina",
+    "description": "15-inch Retina Display, Intel i7, 16GB RAM, 512GB SSD",
+    "price": 1599,
+    "old_price": 1699,
+    "rating": 4.6,
+    "sold": 120,
+    "category": "Apple Mac Collection",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.dHYOkSm3Xz8uFv9d6BuZ5AHaE8?pid=Api"
+  },
+  {
+    "id": 10,
+    "title": "Apple MacBook Pro 16 2023",
+    "description": "16-inch, Apple M3 Max chip, 32GB RAM, 2TB SSD",
+    "price": 3799,
+    "old_price": 3999,
+    "rating": 5.0,
+    "sold": 19,
+    "category": "Professional Laptops",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.8ia9JWqRTPIxTGMe5ylSMAHaDt?pid=Api"
+  },
+  {
+    "id": 11,
+    "title": "Apple MacBook Pro 13 Touch Bar",
+    "description": "13-inch, Intel i5, 8GB RAM, 512GB SSD",
+    "price": 1499,
+    "old_price": 1599,
+    "rating": 4.5,
+    "sold": 65,
+    "category": "Laptop - MacBook Pro",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.C6_7Iv6Ento5iNepcxMgpAHaFj?pid=Api"
+  },
+  {
+    "id": 12,
+    "title": "Apple MacBook Pro 14 2024",
+    "description": "14-inch Retina, Apple M3 chip, 16GB RAM, 512GB SSD",
+    "price": 2199,
+    "old_price": 2399,
+    "rating": 4.9,
+    "sold": 47,
+    "category": "Ultrabook - Apple",
+    "image": "https://tse4.mm.bing.net/th/id/OIP.2ElKAilNAuKre_HoiU_VLgHaFj?pid=Api"
+  },
+  {
+    "id": 13,
+    "title": "Apple MacBook Pro 16 Space Gray",
+    "description": "16-inch Retina, Apple M2 Pro, 32GB RAM, 1TB SSD",
+    "price": 3099,
+    "old_price": 3299,
+    "rating": 5.0,
+    "sold": 28,
+    "category": "Notebook - Apple",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.6pbbCNkIfwwX99p0Al5lIwHaFj?pid=Api"
+  },
+  {
+    "id": 14,
+    "title": "Apple MacBook Pro 13 Silver",
+    "description": "13-inch, Intel i5, 8GB RAM, 256GB SSD",
+    "price": 1099,
+    "old_price": 1199,
+    "rating": 4.7,
+    "sold": 103,
+    "category": "Apple Devices",
+    "image": "https://tse4.mm.bing.net/th/id/OIP.3n-YqDRM6mD-8TZntD54LQHaHa?pid=Api"
+  },
+  {
+    "id": 15,
+    "title": "Apple MacBook Pro 14 2023",
+    "description": "14-inch Retina, Apple M2 Pro chip, 16GB RAM, 1TB SSD",
+    "price": 2399,
+    "old_price": 2599,
+    "rating": 5.0,
+    "sold": 36,
+    "category": "Premium Laptops",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.zarHFMhZNyJBtL6UeWPfVgHaFj?pid=Api"
+  },
+  {
+    "id": 16,
+    "title": "Apple MacBook Pro 16 2024",
+    "description": "16-inch Retina, Apple M3 Pro chip, 32GB RAM, 2TB SSD",
+    "price": 3899,
+    "old_price": 4099,
+    "rating": 5.0,
+    "sold": 22,
+    "category": "Workstation Laptops",
+    "image": "https://tse1.mm.bing.net/th/id/OIP.kHgJ_YPWQoP1dWWGx3yY4gHaEK?pid=Api"
+  },
+  {
+    "id": 17,
+    "title": "Apple MacBook Pro 13 2022",
+    "description": "13-inch, Apple M2 chip, 8GB RAM, 256GB SSD",
+    "price": 1299,
+    "old_price": 1399,
+    "rating": 4.8,
+    "sold": 95,
+    "category": "Apple Mac Collection",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.dHYOkSm3Xz8uFv9d6BuZ5AHaE8?pid=Api"
+  },
+  {
+    "id": 18,
+    "title": "Apple MacBook Pro 14 M2 Max",
+    "description": "14-inch Retina, Apple M2 Max chip, 32GB RAM, 1TB SSD",
+    "price": 3199,
+    "old_price": 3399,
+    "rating": 5.0,
+    "sold": 18,
+    "category": "Professional Laptops",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.6m9tba-t9j8eB_KCSg6NdgHaEI?pid=Api"
+  },
+  {
+    "id": 19,
+    "title": "Apple MacBook Pro 16 Intel",
+    "description": "16-inch Retina, Intel i9, 32GB RAM, 1TB SSD",
+    "price": 2599,
+    "old_price": 2799,
+    "rating": 4.7,
+    "sold": 39,
+    "category": "Portable Macs",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.dlSkCUgkmayR6fz39LBEcwHaEK?pid=Api"
+  },
+  {
+    "id": 20,
+    "title": "Apple MacBook Pro 13 2025",
+    "description": "13-inch, Apple M3 chip, 16GB RAM, 512GB SSD",
+    "price": 1799,
+    "old_price": 1899,
+    "rating": 4.9,
+    "sold": 26,
+    "category": "Apple Devices",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.C6_7Iv6Ento5iNepcxMgpAHaFj?pid=Api"
+  }
+]
